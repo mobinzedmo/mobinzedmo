@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:312E81,70:0F766E,100:06B6D4&height=250&section=header&text=Mobin%20Zedmo&fontSize=54&fontColor=F8FAFC&fontAlignY=36&animation=twinkling&animationDuration=4500&desc=Just%20a%20small-time%20programmer&descAlignY=60&descSize=17" width="100%" alt="Mobin Zedmo — just a small-time programmer" />
 </p>
@@ -49,6 +48,14 @@
 ### Bits & pieces
 
 HTML · CSS · JavaScript · IndexedDB · Service Workers · PWAs
+
+---
+
+### Elsewhere
+
+- [Instagram · @its.called.mobin](https://www.instagram.com/its.called.mobin/)
+  Private page — I don’t accept every request.
+- [Telegram · Gitram](https://t.me/+tANfOab5JKk3YWVk)
 
 <p align="center">
   <sub>Still figuring things out. That’s kind of the fun part.</sub>
