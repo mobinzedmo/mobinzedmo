@@ -1,9 +1,13 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0891B2&height=220&section=header&text=Mobin%20Zedmo&fontSize=48&fontColor=F8FAFC&fontAlignY=36&animation=fadeIn&desc=Commerce%20%7C%20Persian-first%20web%20experiences&descAlignY=60&descSize=16" width="100%" alt="Mobin Zedmo — commerce and Persian-first web experiences" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:312E81,70:0F766E,100:06B6D4&height=250&section=header&text=Mobin%20Zedmo&fontSize=54&fontColor=F8FAFC&fontAlignY=36&animation=twinkling&animationDuration=4500&desc=Commerce%20%7C%20Persian-first%20web%20experiences&descAlignY=60&descSize=17" width="100%" alt="Mobin Zedmo — commerce and Persian-first web experiences" />
 </p>
 
 <p align="center">
-  <strong>Thoughtful storefronts. Useful tools. Built for real workflows.</strong><br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1100&color=67E8F9&center=true&vCenter=true&width=850&height=50&lines=Building+Persian-first+digital+products;Commerce+experiences+%7C+practical+web+tools;Thoughtful+storefronts+for+real+workflows" alt="Building Persian-first digital products, commerce experiences and practical web tools" />
+</p>
+
+<p align="center">
   I build e-commerce experiences and practical web tools, with a special focus on Persian-first interfaces.
 </p>
 
