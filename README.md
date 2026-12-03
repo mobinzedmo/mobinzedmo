@@ -1,1 +1,47 @@
-# Personal-GitHub-profile-and-project-showcase.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0891B2&height=220&section=header&text=Mobin%20Zedmo&fontSize=48&fontColor=F8FAFC&fontAlignY=36&animation=fadeIn&desc=Commerce%20%7C%20Persian-first%20web%20experiences&descAlignY=60&descSize=16" width="100%" alt="Mobin Zedmo — commerce and Persian-first web experiences" />
+</p>
+
+<p align="center">
+  <strong>Thoughtful storefronts. Useful tools. Built for real workflows.</strong><br />
+  I build e-commerce experiences and practical web tools, with a special focus on Persian-first interfaces.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/IndexedDB-0F766E?style=flat-square&logo=databricks&logoColor=white" alt="IndexedDB" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="Progressive Web App" />
+</p>
+
+---
+
+### What I build
+
+- **Commerce experiences** — storefronts and tools that make everyday business workflows clearer.
+- **Persian-first interfaces** — right-to-left layouts, Jalali dates, and local currency support.
+- **Practical web apps** — lightweight projects with offline support and browser-based storage where it fits.
+
+### Featured work
+
+| Project | What it is |
+| --- | --- |
+| [**DIVORE Store Manager**](https://github.com/mobinzedmo/divore-shop-website) | A Persian RTL, offline-ready store operations app for products, inventory, invoices, and reports. Built with vanilla JavaScript, IndexedDB, and a service worker. |
+| [**Shop Management Template**](https://github.com/mobinzedmo/shop-managment-template) | A JavaScript project from my commerce-focused work. |
+| [**Shop Management 2.0**](https://github.com/mobinzedmo/shop-managmnet-2.0) | An HTML project in the same collection. |
+| [**Geymat App Website**](https://github.com/mobinzedmo/app-website-geymat) | A lightweight HTML web project. |
+
+### Tech
+
+`HTML` · `CSS` · `JavaScript` · `IndexedDB` · `Service Workers` · `PWA`
+
+<p align="center">
+  <a href="https://github.com/mobinzedmo?tab=repositories">Browse all repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mobinzedmo?tab=overview">See my GitHub activity</a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mobinzedmo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="150" alt="GitHub profile statistics" />
+</p>
