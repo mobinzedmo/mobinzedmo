@@ -34,14 +34,10 @@
 
 ### Tech
 
-`HTML` · `CSS` · `JavaScript` · `IndexedDB` · `Service Workers` · `PWA`
+HTML · CSS · JavaScript · IndexedDB · Service Workers · PWA
 
 <p align="center">
   <a href="https://github.com/mobinzedmo?tab=repositories">Browse all repositories</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/mobinzedmo?tab=overview">See my GitHub activity</a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mobinzedmo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="150" alt="GitHub profile statistics" />
 </p>
