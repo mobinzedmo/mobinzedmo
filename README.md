@@ -1,14 +1,15 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:312E81,70:0F766E,100:06B6D4&height=250&section=header&text=Mobin%20Zedmo&fontSize=54&fontColor=F8FAFC&fontAlignY=36&animation=twinkling&animationDuration=4500&desc=Commerce%20%7C%20Persian-first%20web%20experiences&descAlignY=60&descSize=17" width="100%" alt="Mobin Zedmo — commerce and Persian-first web experiences" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:312E81,70:0F766E,100:06B6D4&height=250&section=header&text=Mobin%20Zedmo&fontSize=54&fontColor=F8FAFC&fontAlignY=36&animation=twinkling&animationDuration=4500&desc=Just%20a%20small-time%20programmer&descAlignY=60&descSize=17" width="100%" alt="Mobin Zedmo — just a small-time programmer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1100&color=67E8F9&center=true&vCenter=true&width=850&height=50&lines=Building+Persian-first+digital+products;Commerce+experiences+%7C+practical+web+tools;Thoughtful+storefronts+for+real+workflows" alt="Building Persian-first digital products, commerce experiences and practical web tools" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1100&color=67E8F9&center=true&vCenter=true&width=850&height=50&lines=Just+a+small-time+programmer;Turning+random+thoughts+into+real+things;Making,+breaking,+and+sharing+along+the+way" alt="Just a small-time programmer, turning random thoughts into real things and sharing along the way" />
 </p>
 
 <p align="center">
-  I build e-commerce experiences and practical web tools, with a special focus on Persian-first interfaces.
+  I like turning whatever gets stuck in my head into something real.<br />
+  If it’s fun or useful, I share it here.
 </p>
 
 <p align="center">
@@ -21,42 +22,34 @@
 
 ---
 
-### Live showcase · Divore
+### A little something out in the world · Divore
 
 <p align="center">
   <a href="https://divore.ir/">
-    <img src="https://image.thum.io/get/width/1200/crop/700/https://divore.ir/" width="100%" alt="Live preview of the Divore Persian beauty and skincare storefront" />
+    <img src="https://image.thum.io/get/width/1200/crop/700/https://divore.ir/" width="100%" alt="Live preview of the Divore online store" />
   </a>
 </p>
 
 <p align="center">
-  A Persian-first online store for beauty, skincare, and personal-care products.<br />
-  <a href="https://divore.ir/"><strong>Visit the live store →</strong></a>
+  One of those ideas that made it out of my head and onto the internet.<br />
+  <a href="https://divore.ir/"><strong>Take a look →</strong></a>
 </p>
 
 ---
 
-### What I build
+### Things I’ve made along the way
 
-- **Commerce experiences** — storefronts and tools that make everyday business workflows clearer.
-- **Persian-first interfaces** — right-to-left layouts, Jalali dates, and local currency support.
-- **Practical web apps** — lightweight projects with offline support and browser-based storage where it fits.
-
-### Featured work
-
-| Project | What it is |
+| Project | A little context |
 | --- | --- |
-| [**DIVORE Store Manager**](https://github.com/mobinzedmo/divore-shop-website) | A Persian RTL, offline-ready store operations app for products, inventory, invoices, and reports. Built with vanilla JavaScript, IndexedDB, and a service worker. |
-| [**Shop Management Template**](https://github.com/mobinzedmo/shop-managment-template) | A JavaScript project from my commerce-focused work. |
-| [**Shop Management 2.0**](https://github.com/mobinzedmo/shop-managmnet-2.0) | An HTML project in the same collection. |
-| [**Geymat App Website**](https://github.com/mobinzedmo/app-website-geymat) | A lightweight HTML web project. |
+| [**DIVORE Store Manager**](https://github.com/mobinzedmo/divore-shop-website) | A store operations app for products, inventory, invoices, and reports. Built with JavaScript, IndexedDB, and a service worker. |
+| [**Shop Management Template**](https://github.com/mobinzedmo/shop-managment-template) | A small project that grew out of an idea. |
+| [**Shop Management 2.0**](https://github.com/mobinzedmo/shop-managmnet-2.0) | Another little experiment from the same corner of my brain. |
+| [**Geymat App Website**](https://github.com/mobinzedmo/app-website-geymat) | A lightweight web project. |
 
-### Tech
+### Bits & pieces
 
-HTML · CSS · JavaScript · IndexedDB · Service Workers · PWA
+HTML · CSS · JavaScript · IndexedDB · Service Workers · PWAs
 
 <p align="center">
-  <a href="https://github.com/mobinzedmo?tab=repositories">Browse all repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/mobinzedmo?tab=overview">See my GitHub activity</a>
+  <sub>Still figuring things out. That’s kind of the fun part.</sub>
 </p>
