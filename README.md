@@ -55,7 +55,7 @@ HTML · CSS · JavaScript · IndexedDB · Service Workers · PWAs
 
 - [Instagram · @its.called.mobin](https://www.instagram.com/its.called.mobin/)
   Private page — I don’t accept every request.
-- [Telegram · Gitram]([https://t.me/+tANfOab5JKk3YWVk](https://t.me/zedsgitram))
+- [Telegram · Gitram](https://t.me/+tANfOab5JKk3YWVk](https://t.me/zedsgitram))
 
 <p align="center">
   <sub>Still figuring things out. That’s kind of the fun part.</sub>
