@@ -17,6 +17,21 @@
 
 ---
 
+### Live showcase · Divore
+
+<p align="center">
+  <a href="https://divore.ir/">
+    <img src="https://image.thum.io/get/width/1200/crop/700/https://divore.ir/" width="100%" alt="Live preview of the Divore Persian beauty and skincare storefront" />
+  </a>
+</p>
+
+<p align="center">
+  A Persian-first online store for beauty, skincare, and personal-care products.<br />
+  <a href="https://divore.ir/"><strong>Visit the live store →</strong></a>
+</p>
+
+---
+
 ### What I build
 
 - **Commerce experiences** — storefronts and tools that make everyday business workflows clearer.
